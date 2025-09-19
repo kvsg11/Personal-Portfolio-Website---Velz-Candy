@@ -1,2 +1,18 @@
 # Personal-Portfolio-Website---Velz-Candy
-This is my personal portfolio website created using HTML &amp; CSS. It showcases my profile, interests, and projects including an Amazon E-Commerce Clone and a Travel Website. The portfolio highlights my skills as a Web Developer with a simple, clean, and responsive design.
+
+This is my personal portfolio website created using HTML & CSS.
+It showcases:
+
+👤 About Me section with short introduction
+
+🎯 My Interests and My Projects
+
+🛒 Project 1: Amazon E-Commerce Clone
+
+✈️ Project 2: Travel Website
+
+📩 Contact Section for connecting easily
+
+🎨 Simple, clean, and responsive design
+
+The website highlights my skills as a Web Developer, and acts as a digital resume to showcase my projects and interests.
